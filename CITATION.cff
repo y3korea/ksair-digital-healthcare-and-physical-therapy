@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these notebooks, please cite them as below."
+title: "Digital Healthcare and Physical Therapy: companion notebooks"
+version: "1.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/y3korea/ksair-digital-healthcare-and-physical-therapy"
+authors:
+  - family-names: Choi
+    given-names: Wansuk
+    affiliation: Kyungwoon University
+    orcid: "https://orcid.org/0000-0003-1324-6723"
