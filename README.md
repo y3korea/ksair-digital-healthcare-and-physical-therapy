@@ -47,6 +47,7 @@ Tested with Python 3.12 and 3.13.
 ## About the data
 
 - All notebooks use **simulated data created for teaching** with a fixed seed. Results illustrate methods only and must **not** be cited as research findings.
+- The same simulated datasets are also saved as CSV files in [`data/`](data/) (see [`data/README.md`](data/README.md) for a description of every file and column), so you can open them in Excel, R, SPSS or jamovi. The notebooks do not need these files to run.
 - Clinical thresholds (for example heart-rate zones, TUG cut-offs or alert rules) are editable parameters. Local guidelines and institutional protocols take precedence.
 - Never upload identifiable patient information to Colab or to this repository. Analyse real data only with institutional approval and after de-identification (see Chapter 10 and Appendix A of the book).
 
