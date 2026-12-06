@@ -1,0 +1,1871 @@
+user,group,cohort,week_since_start,sessions
+0,App + remote support,6,0,1
+0,App + remote support,6,1,3
+0,App + remote support,6,2,1
+0,App + remote support,6,4,5
+0,App + remote support,6,5,6
+0,App + remote support,6,6,7
+0,App + remote support,6,8,7
+0,App + remote support,6,10,2
+1,Paper handout,1,0,1
+1,Paper handout,1,2,2
+1,Paper handout,1,4,5
+1,Paper handout,1,6,1
+1,Paper handout,1,10,3
+1,Paper handout,1,11,2
+2,App + remote support,0,0,4
+2,App + remote support,0,1,5
+2,App + remote support,0,3,3
+2,App + remote support,0,4,2
+2,App + remote support,0,6,6
+2,App + remote support,0,9,1
+2,App + remote support,0,10,4
+2,App + remote support,0,11,4
+3,App + remote support,5,1,3
+3,App + remote support,5,2,5
+3,App + remote support,5,4,4
+3,App + remote support,5,6,3
+3,App + remote support,5,7,5
+3,App + remote support,5,8,1
+3,App + remote support,5,9,4
+4,App + remote support,2,1,3
+4,App + remote support,2,2,2
+4,App + remote support,2,3,4
+4,App + remote support,2,8,1
+4,App + remote support,2,10,2
+4,App + remote support,2,11,2
+5,Paper handout,3,1,3
+5,Paper handout,3,3,2
+6,App + remote support,0,0,6
+6,App + remote support,0,1,3
+6,App + remote support,0,4,3
+6,App + remote support,0,5,4
+6,App + remote support,0,9,4
+6,App + remote support,0,11,9
+7,App + remote support,2,0,2
+7,App + remote support,2,1,1
+7,App + remote support,2,2,3
+7,App + remote support,2,4,4
+7,App + remote support,2,5,4
+7,App + remote support,2,6,6
+7,App + remote support,2,10,6
+7,App + remote support,2,11,7
+8,Paper handout,5,1,6
+8,Paper handout,5,3,3
+8,Paper handout,5,4,3
+8,Paper handout,5,6,5
+9,Paper handout,2,0,3
+9,Paper handout,2,1,7
+9,Paper handout,2,2,2
+9,Paper handout,2,3,3
+9,Paper handout,2,10,6
+10,App + remote support,6,0,1
+10,App + remote support,6,2,2
+10,App + remote support,6,3,2
+10,App + remote support,6,5,1
+10,App + remote support,6,6,5
+11,App + remote support,6,0,5
+11,App + remote support,6,1,4
+11,App + remote support,6,3,3
+11,App + remote support,6,5,5
+11,App + remote support,6,6,7
+11,App + remote support,6,10,2
+12,App + remote support,5,0,5
+12,App + remote support,5,1,9
+12,App + remote support,5,2,2
+12,App + remote support,5,3,5
+12,App + remote support,5,7,6
+12,App + remote support,5,10,0
+12,App + remote support,5,11,5
+13,Paper handout,7,0,1
+13,Paper handout,7,1,3
+13,Paper handout,7,3,2
+13,Paper handout,7,4,1
+13,Paper handout,7,9,3
+14,App + remote support,5,0,4
+14,App + remote support,5,1,6
+14,App + remote support,5,2,3
+14,App + remote support,5,3,4
+14,App + remote support,5,4,1
+14,App + remote support,5,6,5
+14,App + remote support,5,7,4
+14,App + remote support,5,9,10
+14,App + remote support,5,10,3
+15,App + remote support,1,0,4
+15,App + remote support,1,1,8
+15,App + remote support,1,2,3
+15,App + remote support,1,3,4
+15,App + remote support,1,5,4
+15,App + remote support,1,6,2
+15,App + remote support,1,8,2
+15,App + remote support,1,10,3
+15,App + remote support,1,11,2
+16,App + remote support,6,0,5
+16,App + remote support,6,1,2
+16,App + remote support,6,2,4
+16,App + remote support,6,4,2
+16,App + remote support,6,6,7
+16,App + remote support,6,9,3
+17,App + remote support,5,0,2
+17,App + remote support,5,2,4
+17,App + remote support,5,3,1
+17,App + remote support,5,6,3
+17,App + remote support,5,7,1
+17,App + remote support,5,10,2
+18,Paper handout,0,1,2
+18,Paper handout,0,9,2
+19,Paper handout,2,0,3
+19,Paper handout,2,1,7
+19,Paper handout,2,2,1
+19,Paper handout,2,3,3
+19,Paper handout,2,4,1
+19,Paper handout,2,5,2
+19,Paper handout,2,7,0
+19,Paper handout,2,11,4
+20,Paper handout,1,0,2
+20,Paper handout,1,2,5
+20,Paper handout,1,3,2
+20,Paper handout,1,10,4
+21,Paper handout,7,0,1
+21,Paper handout,7,1,8
+21,Paper handout,7,5,3
+22,App + remote support,5,0,4
+22,App + remote support,5,1,1
+22,App + remote support,5,2,2
+22,App + remote support,5,3,4
+22,App + remote support,5,4,5
+22,App + remote support,5,6,1
+22,App + remote support,5,7,6
+22,App + remote support,5,9,3
+22,App + remote support,5,10,3
+22,App + remote support,5,11,4
+23,App + remote support,7,0,0
+23,App + remote support,7,1,5
+23,App + remote support,7,2,1
+23,App + remote support,7,3,5
+23,App + remote support,7,4,4
+23,App + remote support,7,5,4
+23,App + remote support,7,6,5
+23,App + remote support,7,7,4
+23,App + remote support,7,10,4
+23,App + remote support,7,11,5
+24,App + remote support,2,0,4
+24,App + remote support,2,1,1
+24,App + remote support,2,2,4
+24,App + remote support,2,3,7
+24,App + remote support,2,5,3
+24,App + remote support,2,8,10
+24,App + remote support,2,10,6
+25,App + remote support,5,0,6
+25,App + remote support,5,1,7
+25,App + remote support,5,2,2
+25,App + remote support,5,3,1
+25,App + remote support,5,4,4
+25,App + remote support,5,5,2
+25,App + remote support,5,6,3
+25,App + remote support,5,7,4
+25,App + remote support,5,11,4
+26,App + remote support,4,0,5
+26,App + remote support,4,1,6
+26,App + remote support,4,2,4
+26,App + remote support,4,3,6
+26,App + remote support,4,6,1
+26,App + remote support,4,7,3
+26,App + remote support,4,9,3
+26,App + remote support,4,10,2
+27,Paper handout,6,2,5
+27,Paper handout,6,5,1
+27,Paper handout,6,7,1
+27,Paper handout,6,8,1
+28,App + remote support,0,1,5
+28,App + remote support,0,2,4
+28,App + remote support,0,3,2
+28,App + remote support,0,5,0
+28,App + remote support,0,6,4
+28,App + remote support,0,7,5
+28,App + remote support,0,8,0
+28,App + remote support,0,10,2
+29,App + remote support,4,0,5
+29,App + remote support,4,1,1
+29,App + remote support,4,2,6
+29,App + remote support,4,4,2
+29,App + remote support,4,7,2
+29,App + remote support,4,8,1
+29,App + remote support,4,9,3
+29,App + remote support,4,11,7
+30,App + remote support,5,0,3
+30,App + remote support,5,1,3
+30,App + remote support,5,2,4
+30,App + remote support,5,3,3
+30,App + remote support,5,4,2
+30,App + remote support,5,5,3
+30,App + remote support,5,7,2
+30,App + remote support,5,10,4
+30,App + remote support,5,11,6
+31,App + remote support,6,0,4
+31,App + remote support,6,1,5
+31,App + remote support,6,2,2
+31,App + remote support,6,4,3
+31,App + remote support,6,8,7
+31,App + remote support,6,10,3
+32,Paper handout,5,2,1
+32,Paper handout,5,3,1
+32,Paper handout,5,6,2
+32,Paper handout,5,8,0
+33,Paper handout,3,0,3
+33,Paper handout,3,2,1
+33,Paper handout,3,4,3
+33,Paper handout,3,5,3
+33,Paper handout,3,6,1
+33,Paper handout,3,9,3
+33,Paper handout,3,10,4
+34,Paper handout,3,0,3
+34,Paper handout,3,1,2
+34,Paper handout,3,3,2
+34,Paper handout,3,5,2
+34,Paper handout,3,7,4
+34,Paper handout,3,10,4
+34,Paper handout,3,11,4
+35,App + remote support,2,0,1
+35,App + remote support,2,1,2
+35,App + remote support,2,2,5
+35,App + remote support,2,3,4
+35,App + remote support,2,8,4
+35,App + remote support,2,9,3
+35,App + remote support,2,10,4
+35,App + remote support,2,11,0
+36,Paper handout,1,0,3
+36,Paper handout,1,1,2
+36,Paper handout,1,4,1
+36,Paper handout,1,6,0
+37,App + remote support,2,0,7
+37,App + remote support,2,2,4
+37,App + remote support,2,3,2
+37,App + remote support,2,8,5
+37,App + remote support,2,9,2
+38,Paper handout,1,0,1
+38,Paper handout,1,1,2
+38,Paper handout,1,2,3
+38,Paper handout,1,3,3
+38,Paper handout,1,7,3
+38,Paper handout,1,10,4
+39,App + remote support,1,0,3
+39,App + remote support,1,2,4
+39,App + remote support,1,4,0
+39,App + remote support,1,5,4
+39,App + remote support,1,7,3
+39,App + remote support,1,8,4
+39,App + remote support,1,11,6
+40,App + remote support,6,0,4
+40,App + remote support,6,1,0
+40,App + remote support,6,2,4
+40,App + remote support,6,3,3
+40,App + remote support,6,4,4
+40,App + remote support,6,5,1
+40,App + remote support,6,6,3
+40,App + remote support,6,7,4
+40,App + remote support,6,9,2
+41,App + remote support,4,0,5
+41,App + remote support,4,1,4
+41,App + remote support,4,2,2
+41,App + remote support,4,3,0
+41,App + remote support,4,4,3
+41,App + remote support,4,10,5
+42,App + remote support,0,0,1
+42,App + remote support,0,1,2
+42,App + remote support,0,2,4
+42,App + remote support,0,3,7
+42,App + remote support,0,5,3
+42,App + remote support,0,6,5
+42,App + remote support,0,8,1
+42,App + remote support,0,9,5
+42,App + remote support,0,11,3
+43,App + remote support,3,0,3
+43,App + remote support,3,1,5
+43,App + remote support,3,2,3
+43,App + remote support,3,4,6
+43,App + remote support,3,5,4
+43,App + remote support,3,6,1
+43,App + remote support,3,9,4
+43,App + remote support,3,10,0
+44,App + remote support,2,0,5
+44,App + remote support,2,1,3
+44,App + remote support,2,2,2
+44,App + remote support,2,3,0
+44,App + remote support,2,5,8
+44,App + remote support,2,7,1
+44,App + remote support,2,8,6
+44,App + remote support,2,9,2
+45,Paper handout,5,0,4
+45,Paper handout,5,1,1
+45,Paper handout,5,2,4
+45,Paper handout,5,5,1
+45,Paper handout,5,6,2
+46,Paper handout,6,0,1
+46,Paper handout,6,3,1
+46,Paper handout,6,4,1
+46,Paper handout,6,5,3
+47,Paper handout,0,0,4
+47,Paper handout,0,8,3
+47,Paper handout,0,11,3
+48,App + remote support,3,0,4
+48,App + remote support,3,1,4
+48,App + remote support,3,2,2
+48,App + remote support,3,3,4
+48,App + remote support,3,4,3
+48,App + remote support,3,5,1
+48,App + remote support,3,6,9
+48,App + remote support,3,9,3
+48,App + remote support,3,10,2
+48,App + remote support,3,11,3
+49,Paper handout,3,0,6
+49,Paper handout,3,1,6
+49,Paper handout,3,2,5
+49,Paper handout,3,6,2
+49,Paper handout,3,11,4
+50,Paper handout,7,0,2
+50,Paper handout,7,1,6
+50,Paper handout,7,2,0
+50,Paper handout,7,5,1
+50,Paper handout,7,8,1
+50,Paper handout,7,9,7
+51,App + remote support,2,0,1
+51,App + remote support,2,1,3
+51,App + remote support,2,2,1
+51,App + remote support,2,3,8
+51,App + remote support,2,5,3
+51,App + remote support,2,6,4
+51,App + remote support,2,9,7
+51,App + remote support,2,10,4
+52,Paper handout,1,0,3
+52,Paper handout,1,1,5
+52,Paper handout,1,5,5
+52,Paper handout,1,6,4
+52,Paper handout,1,7,1
+52,Paper handout,1,10,3
+53,Paper handout,1,0,1
+53,Paper handout,1,1,4
+53,Paper handout,1,2,3
+53,Paper handout,1,3,2
+53,Paper handout,1,5,4
+53,Paper handout,1,7,2
+53,Paper handout,1,9,3
+54,App + remote support,3,0,6
+54,App + remote support,3,1,4
+54,App + remote support,3,2,2
+54,App + remote support,3,3,1
+54,App + remote support,3,4,4
+54,App + remote support,3,6,4
+54,App + remote support,3,7,4
+54,App + remote support,3,8,4
+54,App + remote support,3,9,3
+54,App + remote support,3,11,4
+55,App + remote support,4,0,1
+55,App + remote support,4,1,1
+55,App + remote support,4,2,5
+55,App + remote support,4,6,3
+55,App + remote support,4,7,2
+55,App + remote support,4,9,2
+55,App + remote support,4,10,7
+55,App + remote support,4,11,3
+56,App + remote support,2,1,1
+56,App + remote support,2,2,3
+56,App + remote support,2,3,1
+56,App + remote support,2,4,3
+56,App + remote support,2,6,1
+56,App + remote support,2,7,5
+56,App + remote support,2,8,3
+57,Paper handout,3,0,3
+57,Paper handout,3,1,1
+57,Paper handout,3,2,1
+57,Paper handout,3,4,2
+57,Paper handout,3,11,4
+58,Paper handout,5,0,2
+58,Paper handout,5,1,4
+58,Paper handout,5,2,1
+58,Paper handout,5,3,3
+59,App + remote support,2,0,2
+59,App + remote support,2,1,3
+59,App + remote support,2,2,4
+59,App + remote support,2,4,3
+59,App + remote support,2,5,0
+59,App + remote support,2,7,5
+59,App + remote support,2,8,1
+60,App + remote support,7,0,3
+60,App + remote support,7,1,2
+60,App + remote support,7,3,2
+60,App + remote support,7,4,5
+60,App + remote support,7,5,4
+60,App + remote support,7,6,4
+60,App + remote support,7,7,2
+60,App + remote support,7,9,1
+60,App + remote support,7,10,5
+60,App + remote support,7,11,3
+61,Paper handout,1,3,2
+61,Paper handout,1,4,3
+61,Paper handout,1,6,3
+61,Paper handout,1,11,5
+62,App + remote support,7,0,7
+62,App + remote support,7,1,3
+62,App + remote support,7,2,1
+62,App + remote support,7,5,4
+62,App + remote support,7,6,5
+62,App + remote support,7,8,1
+62,App + remote support,7,9,5
+63,Paper handout,6,0,4
+63,Paper handout,6,1,4
+63,Paper handout,6,3,4
+63,Paper handout,6,4,5
+63,Paper handout,6,6,1
+63,Paper handout,6,9,1
+63,Paper handout,6,11,4
+64,App + remote support,7,0,0
+64,App + remote support,7,1,3
+64,App + remote support,7,2,2
+64,App + remote support,7,4,1
+64,App + remote support,7,6,5
+64,App + remote support,7,7,6
+64,App + remote support,7,9,4
+64,App + remote support,7,11,0
+65,Paper handout,6,0,2
+65,Paper handout,6,3,5
+65,Paper handout,6,4,3
+65,Paper handout,6,9,3
+65,Paper handout,6,10,3
+66,App + remote support,4,0,4
+66,App + remote support,4,1,6
+66,App + remote support,4,3,4
+66,App + remote support,4,4,4
+66,App + remote support,4,7,6
+66,App + remote support,4,8,4
+66,App + remote support,4,10,2
+67,Paper handout,4,0,1
+67,Paper handout,4,9,2
+67,Paper handout,4,11,2
+68,Paper handout,1,0,2
+68,Paper handout,1,1,2
+68,Paper handout,1,7,3
+69,App + remote support,2,1,4
+69,App + remote support,2,8,2
+69,App + remote support,2,10,0
+70,Paper handout,3,0,3
+70,Paper handout,3,2,4
+70,Paper handout,3,3,3
+70,Paper handout,3,4,1
+70,Paper handout,3,5,0
+70,Paper handout,3,9,1
+70,Paper handout,3,10,3
+71,Paper handout,7,0,4
+71,Paper handout,7,1,0
+71,Paper handout,7,2,2
+71,Paper handout,7,3,4
+71,Paper handout,7,6,2
+72,App + remote support,6,0,6
+72,App + remote support,6,1,5
+72,App + remote support,6,2,4
+72,App + remote support,6,3,1
+72,App + remote support,6,4,6
+72,App + remote support,6,6,4
+72,App + remote support,6,11,5
+73,Paper handout,4,0,2
+73,Paper handout,4,2,3
+73,Paper handout,4,5,2
+73,Paper handout,4,6,1
+74,Paper handout,4,2,0
+74,Paper handout,4,5,3
+74,Paper handout,4,6,5
+74,Paper handout,4,7,1
+75,App + remote support,3,0,3
+75,App + remote support,3,1,4
+75,App + remote support,3,2,4
+75,App + remote support,3,3,5
+75,App + remote support,3,5,1
+75,App + remote support,3,6,2
+75,App + remote support,3,9,2
+75,App + remote support,3,10,3
+76,App + remote support,3,0,3
+76,App + remote support,3,1,1
+76,App + remote support,3,3,4
+76,App + remote support,3,4,3
+76,App + remote support,3,5,5
+76,App + remote support,3,8,2
+77,Paper handout,7,0,5
+77,Paper handout,7,1,0
+77,Paper handout,7,2,2
+77,Paper handout,7,3,2
+77,Paper handout,7,4,3
+77,Paper handout,7,6,4
+78,App + remote support,0,0,3
+78,App + remote support,0,1,4
+78,App + remote support,0,2,3
+78,App + remote support,0,4,5
+78,App + remote support,0,5,5
+78,App + remote support,0,6,2
+78,App + remote support,0,8,1
+79,App + remote support,2,0,2
+79,App + remote support,2,2,1
+79,App + remote support,2,3,3
+79,App + remote support,2,4,3
+79,App + remote support,2,6,1
+79,App + remote support,2,7,5
+79,App + remote support,2,10,2
+80,Paper handout,3,0,2
+80,Paper handout,3,1,1
+80,Paper handout,3,4,1
+80,Paper handout,3,7,6
+80,Paper handout,3,11,1
+81,App + remote support,5,1,0
+81,App + remote support,5,2,4
+81,App + remote support,5,4,1
+81,App + remote support,5,6,7
+81,App + remote support,5,7,2
+81,App + remote support,5,8,3
+81,App + remote support,5,9,2
+82,Paper handout,3,0,2
+82,Paper handout,3,2,3
+82,Paper handout,3,5,4
+82,Paper handout,3,9,4
+83,Paper handout,2,4,2
+84,App + remote support,0,0,4
+84,App + remote support,0,2,5
+84,App + remote support,0,4,3
+84,App + remote support,0,5,1
+84,App + remote support,0,6,8
+84,App + remote support,0,7,3
+84,App + remote support,0,10,3
+84,App + remote support,0,11,5
+85,App + remote support,2,0,4
+85,App + remote support,2,1,2
+85,App + remote support,2,2,5
+85,App + remote support,2,3,4
+85,App + remote support,2,6,5
+85,App + remote support,2,8,4
+85,App + remote support,2,9,4
+85,App + remote support,2,11,4
+86,Paper handout,0,0,5
+86,Paper handout,0,1,2
+86,Paper handout,0,2,3
+86,Paper handout,0,3,3
+86,Paper handout,0,4,1
+86,Paper handout,0,8,4
+86,Paper handout,0,10,3
+87,Paper handout,5,0,2
+87,Paper handout,5,1,3
+87,Paper handout,5,2,0
+87,Paper handout,5,3,3
+87,Paper handout,5,5,4
+88,Paper handout,3,0,1
+88,Paper handout,3,1,4
+88,Paper handout,3,5,3
+88,Paper handout,3,11,4
+89,Paper handout,1,0,5
+89,Paper handout,1,1,4
+89,Paper handout,1,2,4
+89,Paper handout,1,3,4
+89,Paper handout,1,5,4
+89,Paper handout,1,6,5
+89,Paper handout,1,8,0
+89,Paper handout,1,9,4
+90,App + remote support,4,0,7
+90,App + remote support,4,1,2
+90,App + remote support,4,3,3
+90,App + remote support,4,4,4
+90,App + remote support,4,5,3
+90,App + remote support,4,6,2
+90,App + remote support,4,7,5
+90,App + remote support,4,8,5
+90,App + remote support,4,10,3
+90,App + remote support,4,11,1
+91,App + remote support,3,0,5
+91,App + remote support,3,1,3
+91,App + remote support,3,2,2
+91,App + remote support,3,3,4
+91,App + remote support,3,4,2
+91,App + remote support,3,6,9
+91,App + remote support,3,7,4
+92,App + remote support,3,0,5
+92,App + remote support,3,1,6
+92,App + remote support,3,4,7
+92,App + remote support,3,5,3
+92,App + remote support,3,6,3
+92,App + remote support,3,7,3
+92,App + remote support,3,8,4
+93,Paper handout,4,0,2
+93,Paper handout,4,1,0
+93,Paper handout,4,2,4
+93,Paper handout,4,3,2
+93,Paper handout,4,4,1
+94,Paper handout,5,0,2
+94,Paper handout,5,1,6
+94,Paper handout,5,2,2
+94,Paper handout,5,6,5
+94,Paper handout,5,9,0
+95,App + remote support,1,0,4
+95,App + remote support,1,1,3
+95,App + remote support,1,2,2
+95,App + remote support,1,3,1
+95,App + remote support,1,4,2
+95,App + remote support,1,6,5
+95,App + remote support,1,11,2
+96,Paper handout,1,0,6
+96,Paper handout,1,3,1
+96,Paper handout,1,4,2
+96,Paper handout,1,5,0
+96,Paper handout,1,8,2
+97,App + remote support,5,0,4
+97,App + remote support,5,1,5
+97,App + remote support,5,3,10
+97,App + remote support,5,4,2
+97,App + remote support,5,5,3
+98,Paper handout,7,0,2
+98,Paper handout,7,2,1
+98,Paper handout,7,8,5
+98,Paper handout,7,10,3
+99,App + remote support,4,0,2
+99,App + remote support,4,2,4
+99,App + remote support,4,4,1
+99,App + remote support,4,7,3
+100,Paper handout,3,0,2
+100,Paper handout,3,1,2
+100,Paper handout,3,3,2
+100,Paper handout,3,5,3
+101,Paper handout,4,0,8
+101,Paper handout,4,1,0
+101,Paper handout,4,2,1
+101,Paper handout,4,3,2
+101,Paper handout,4,5,0
+101,Paper handout,4,7,2
+102,Paper handout,0,0,2
+102,Paper handout,0,2,3
+102,Paper handout,0,8,3
+102,Paper handout,0,9,4
+103,Paper handout,2,0,0
+103,Paper handout,2,1,0
+103,Paper handout,2,2,2
+103,Paper handout,2,5,3
+104,App + remote support,2,1,3
+104,App + remote support,2,3,3
+104,App + remote support,2,4,6
+104,App + remote support,2,5,3
+104,App + remote support,2,6,3
+105,App + remote support,3,0,3
+105,App + remote support,3,1,1
+105,App + remote support,3,2,3
+105,App + remote support,3,7,4
+105,App + remote support,3,9,4
+105,App + remote support,3,10,3
+105,App + remote support,3,11,3
+106,Paper handout,5,0,4
+106,Paper handout,5,2,4
+106,Paper handout,5,3,2
+106,Paper handout,5,4,1
+106,Paper handout,5,9,3
+106,Paper handout,5,10,1
+107,Paper handout,3,0,3
+107,Paper handout,3,1,4
+107,Paper handout,3,3,5
+107,Paper handout,3,4,2
+107,Paper handout,3,5,3
+107,Paper handout,3,6,2
+107,Paper handout,3,8,2
+108,App + remote support,6,0,7
+108,App + remote support,6,1,0
+108,App + remote support,6,3,1
+108,App + remote support,6,4,9
+108,App + remote support,6,5,11
+108,App + remote support,6,7,1
+108,App + remote support,6,8,4
+108,App + remote support,6,11,6
+109,Paper handout,3,0,4
+109,Paper handout,3,1,3
+109,Paper handout,3,2,1
+109,Paper handout,3,3,3
+110,Paper handout,0,2,3
+110,Paper handout,0,3,0
+110,Paper handout,0,10,3
+110,Paper handout,0,11,4
+111,Paper handout,5,0,4
+111,Paper handout,5,1,1
+111,Paper handout,5,2,4
+111,Paper handout,5,3,5
+111,Paper handout,5,8,1
+112,Paper handout,6,1,4
+112,Paper handout,6,2,4
+112,Paper handout,6,8,2
+112,Paper handout,6,10,1
+113,App + remote support,4,0,3
+113,App + remote support,4,1,2
+113,App + remote support,4,3,2
+113,App + remote support,4,5,5
+113,App + remote support,4,6,1
+113,App + remote support,4,10,4
+114,App + remote support,7,0,3
+114,App + remote support,7,2,6
+114,App + remote support,7,4,2
+114,App + remote support,7,5,5
+114,App + remote support,7,6,2
+114,App + remote support,7,8,0
+114,App + remote support,7,10,1
+115,App + remote support,3,0,3
+115,App + remote support,3,1,4
+115,App + remote support,3,2,7
+115,App + remote support,3,3,3
+115,App + remote support,3,5,1
+115,App + remote support,3,7,2
+115,App + remote support,3,8,4
+115,App + remote support,3,9,4
+115,App + remote support,3,11,3
+116,Paper handout,6,1,5
+116,Paper handout,6,3,2
+116,Paper handout,6,7,2
+116,Paper handout,6,11,2
+117,Paper handout,0,1,3
+117,Paper handout,0,4,2
+117,Paper handout,0,8,2
+117,Paper handout,0,10,1
+118,App + remote support,0,0,4
+118,App + remote support,0,1,4
+118,App + remote support,0,2,4
+118,App + remote support,0,3,3
+118,App + remote support,0,6,5
+118,App + remote support,0,8,5
+118,App + remote support,0,11,2
+119,Paper handout,6,0,3
+119,Paper handout,6,1,2
+119,Paper handout,6,3,4
+119,Paper handout,6,11,3
+120,App + remote support,6,0,4
+120,App + remote support,6,1,3
+120,App + remote support,6,2,3
+120,App + remote support,6,4,3
+120,App + remote support,6,5,3
+120,App + remote support,6,9,6
+121,App + remote support,4,0,4
+121,App + remote support,4,1,4
+121,App + remote support,4,2,4
+121,App + remote support,4,4,2
+121,App + remote support,4,5,5
+121,App + remote support,4,7,5
+121,App + remote support,4,9,4
+122,App + remote support,6,0,5
+122,App + remote support,6,1,5
+122,App + remote support,6,3,3
+122,App + remote support,6,5,2
+122,App + remote support,6,10,3
+122,App + remote support,6,11,2
+123,Paper handout,2,0,1
+123,Paper handout,2,1,6
+123,Paper handout,2,5,1
+124,App + remote support,5,1,5
+124,App + remote support,5,2,2
+124,App + remote support,5,5,5
+124,App + remote support,5,6,5
+124,App + remote support,5,8,4
+125,App + remote support,3,1,4
+125,App + remote support,3,2,3
+125,App + remote support,3,4,2
+125,App + remote support,3,5,0
+125,App + remote support,3,6,2
+125,App + remote support,3,7,1
+125,App + remote support,3,8,6
+125,App + remote support,3,9,1
+125,App + remote support,3,11,4
+126,Paper handout,2,0,4
+126,Paper handout,2,2,2
+126,Paper handout,2,4,3
+126,Paper handout,2,6,0
+127,App + remote support,0,1,2
+127,App + remote support,0,2,0
+127,App + remote support,0,3,5
+127,App + remote support,0,5,1
+127,App + remote support,0,6,6
+127,App + remote support,0,9,2
+127,App + remote support,0,11,6
+128,Paper handout,1,0,0
+128,Paper handout,1,1,2
+128,Paper handout,1,2,3
+128,Paper handout,1,4,4
+128,Paper handout,1,5,5
+128,Paper handout,1,6,0
+128,Paper handout,1,7,2
+129,App + remote support,7,0,2
+129,App + remote support,7,1,3
+129,App + remote support,7,2,6
+129,App + remote support,7,3,1
+129,App + remote support,7,4,6
+129,App + remote support,7,5,4
+129,App + remote support,7,6,7
+129,App + remote support,7,7,4
+130,App + remote support,3,0,2
+130,App + remote support,3,1,4
+130,App + remote support,3,4,2
+130,App + remote support,3,6,5
+130,App + remote support,3,8,5
+131,App + remote support,7,0,4
+131,App + remote support,7,1,6
+131,App + remote support,7,3,5
+131,App + remote support,7,4,5
+131,App + remote support,7,9,5
+131,App + remote support,7,10,3
+131,App + remote support,7,11,2
+132,App + remote support,2,0,1
+132,App + remote support,2,1,9
+132,App + remote support,2,2,4
+132,App + remote support,2,3,4
+132,App + remote support,2,4,4
+132,App + remote support,2,5,8
+132,App + remote support,2,7,6
+132,App + remote support,2,9,4
+133,App + remote support,0,0,2
+133,App + remote support,0,1,6
+133,App + remote support,0,2,3
+133,App + remote support,0,3,9
+133,App + remote support,0,4,4
+133,App + remote support,0,5,4
+133,App + remote support,0,6,5
+133,App + remote support,0,7,5
+133,App + remote support,0,10,3
+133,App + remote support,0,11,3
+134,App + remote support,2,1,4
+134,App + remote support,2,2,6
+134,App + remote support,2,3,5
+134,App + remote support,2,4,0
+134,App + remote support,2,6,1
+134,App + remote support,2,7,1
+134,App + remote support,2,8,6
+135,Paper handout,2,0,2
+135,Paper handout,2,7,1
+135,Paper handout,2,11,1
+136,App + remote support,5,1,1
+136,App + remote support,5,2,2
+136,App + remote support,5,3,2
+136,App + remote support,5,4,3
+136,App + remote support,5,6,3
+136,App + remote support,5,7,5
+136,App + remote support,5,11,1
+137,Paper handout,5,0,5
+137,Paper handout,5,1,3
+137,Paper handout,5,3,4
+137,Paper handout,5,6,4
+137,Paper handout,5,11,3
+138,Paper handout,5,1,1
+138,Paper handout,5,2,4
+138,Paper handout,5,5,2
+138,Paper handout,5,7,4
+139,App + remote support,2,1,5
+139,App + remote support,2,2,4
+139,App + remote support,2,3,5
+139,App + remote support,2,4,4
+139,App + remote support,2,10,3
+140,App + remote support,3,0,4
+140,App + remote support,3,1,6
+140,App + remote support,3,2,6
+140,App + remote support,3,3,4
+140,App + remote support,3,4,4
+140,App + remote support,3,5,2
+140,App + remote support,3,6,3
+140,App + remote support,3,7,2
+140,App + remote support,3,9,5
+141,App + remote support,4,0,6
+141,App + remote support,4,1,9
+141,App + remote support,4,2,7
+141,App + remote support,4,3,6
+141,App + remote support,4,4,2
+141,App + remote support,4,6,4
+141,App + remote support,4,8,1
+141,App + remote support,4,10,2
+142,Paper handout,4,1,3
+142,Paper handout,4,2,2
+143,App + remote support,3,1,4
+143,App + remote support,3,2,2
+143,App + remote support,3,3,2
+143,App + remote support,3,4,4
+143,App + remote support,3,5,3
+143,App + remote support,3,6,4
+143,App + remote support,3,7,1
+143,App + remote support,3,8,6
+143,App + remote support,3,9,4
+144,App + remote support,1,2,3
+144,App + remote support,1,3,3
+144,App + remote support,1,5,3
+144,App + remote support,1,6,3
+144,App + remote support,1,8,2
+144,App + remote support,1,10,1
+144,App + remote support,1,11,5
+145,Paper handout,6,0,2
+145,Paper handout,6,1,2
+145,Paper handout,6,6,2
+145,Paper handout,6,7,1
+145,Paper handout,6,10,2
+146,Paper handout,4,0,1
+146,Paper handout,4,5,3
+146,Paper handout,4,9,0
+146,Paper handout,4,11,3
+147,Paper handout,7,0,4
+147,Paper handout,7,1,3
+147,Paper handout,7,2,4
+147,Paper handout,7,5,7
+147,Paper handout,7,6,1
+147,Paper handout,7,11,3
+148,Paper handout,7,0,5
+148,Paper handout,7,2,3
+148,Paper handout,7,4,1
+148,Paper handout,7,7,3
+149,App + remote support,7,0,4
+149,App + remote support,7,2,4
+149,App + remote support,7,3,2
+149,App + remote support,7,4,2
+149,App + remote support,7,5,5
+149,App + remote support,7,6,6
+149,App + remote support,7,9,2
+149,App + remote support,7,10,2
+150,App + remote support,7,0,3
+150,App + remote support,7,1,8
+150,App + remote support,7,2,8
+150,App + remote support,7,3,4
+150,App + remote support,7,4,3
+150,App + remote support,7,5,2
+150,App + remote support,7,6,8
+150,App + remote support,7,10,3
+151,App + remote support,4,2,5
+151,App + remote support,4,3,3
+151,App + remote support,4,10,7
+151,App + remote support,4,11,2
+152,Paper handout,2,0,3
+152,Paper handout,2,4,4
+153,Paper handout,1,1,3
+153,Paper handout,1,3,0
+153,Paper handout,1,4,6
+153,Paper handout,1,5,4
+153,Paper handout,1,6,1
+154,App + remote support,0,0,6
+154,App + remote support,0,4,2
+154,App + remote support,0,9,4
+154,App + remote support,0,10,5
+154,App + remote support,0,11,2
+155,Paper handout,7,0,2
+155,Paper handout,7,1,1
+155,Paper handout,7,3,5
+155,Paper handout,7,4,1
+156,App + remote support,2,0,1
+156,App + remote support,2,1,3
+156,App + remote support,2,3,1
+156,App + remote support,2,5,4
+156,App + remote support,2,6,4
+156,App + remote support,2,8,5
+157,Paper handout,0,0,2
+157,Paper handout,0,1,4
+157,Paper handout,0,2,3
+157,Paper handout,0,4,1
+157,Paper handout,0,7,2
+157,Paper handout,0,8,1
+158,App + remote support,0,0,2
+158,App + remote support,0,1,3
+158,App + remote support,0,2,2
+158,App + remote support,0,3,5
+158,App + remote support,0,4,3
+158,App + remote support,0,6,3
+158,App + remote support,0,8,3
+158,App + remote support,0,9,4
+158,App + remote support,0,11,6
+159,Paper handout,2,0,1
+159,Paper handout,2,1,3
+159,Paper handout,2,3,4
+159,Paper handout,2,4,3
+159,Paper handout,2,9,2
+160,Paper handout,7,2,3
+160,Paper handout,7,3,3
+160,Paper handout,7,4,1
+160,Paper handout,7,5,3
+160,Paper handout,7,11,2
+161,App + remote support,2,0,3
+161,App + remote support,2,1,3
+161,App + remote support,2,2,3
+161,App + remote support,2,6,3
+161,App + remote support,2,7,0
+161,App + remote support,2,8,3
+161,App + remote support,2,9,2
+161,App + remote support,2,10,6
+161,App + remote support,2,11,1
+162,App + remote support,0,0,3
+162,App + remote support,0,1,3
+162,App + remote support,0,2,3
+162,App + remote support,0,3,0
+162,App + remote support,0,5,6
+162,App + remote support,0,6,4
+162,App + remote support,0,10,3
+163,App + remote support,5,0,5
+163,App + remote support,5,1,1
+163,App + remote support,5,2,3
+163,App + remote support,5,3,3
+163,App + remote support,5,4,8
+163,App + remote support,5,5,1
+163,App + remote support,5,7,6
+163,App + remote support,5,8,2
+163,App + remote support,5,10,3
+164,Paper handout,0,0,2
+164,Paper handout,0,1,4
+164,Paper handout,0,2,6
+164,Paper handout,0,3,2
+164,Paper handout,0,7,1
+165,Paper handout,3,1,4
+165,Paper handout,3,3,2
+165,Paper handout,3,4,0
+165,Paper handout,3,6,0
+165,Paper handout,3,8,3
+165,Paper handout,3,11,4
+166,Paper handout,0,0,2
+166,Paper handout,0,1,1
+166,Paper handout,0,3,1
+166,Paper handout,0,4,6
+166,Paper handout,0,9,2
+167,Paper handout,0,0,2
+167,Paper handout,0,1,2
+167,Paper handout,0,2,1
+167,Paper handout,0,4,1
+167,Paper handout,0,6,2
+167,Paper handout,0,10,5
+167,Paper handout,0,11,3
+168,Paper handout,2,0,2
+168,Paper handout,2,1,1
+168,Paper handout,2,2,1
+168,Paper handout,2,5,2
+169,App + remote support,0,0,6
+169,App + remote support,0,1,3
+169,App + remote support,0,2,2
+169,App + remote support,0,3,5
+169,App + remote support,0,6,6
+169,App + remote support,0,9,1
+170,Paper handout,6,0,7
+170,Paper handout,6,4,2
+170,Paper handout,6,6,1
+171,App + remote support,4,0,9
+171,App + remote support,4,1,5
+171,App + remote support,4,3,2
+171,App + remote support,4,4,3
+171,App + remote support,4,5,4
+171,App + remote support,4,6,6
+171,App + remote support,4,8,6
+171,App + remote support,4,9,5
+171,App + remote support,4,10,5
+171,App + remote support,4,11,3
+172,App + remote support,7,0,4
+172,App + remote support,7,1,5
+172,App + remote support,7,2,3
+172,App + remote support,7,3,2
+172,App + remote support,7,5,3
+172,App + remote support,7,6,2
+172,App + remote support,7,9,9
+172,App + remote support,7,11,5
+173,App + remote support,3,0,3
+173,App + remote support,3,1,2
+173,App + remote support,3,2,2
+173,App + remote support,3,5,0
+173,App + remote support,3,6,2
+173,App + remote support,3,7,7
+173,App + remote support,3,8,1
+174,Paper handout,4,0,5
+174,Paper handout,4,3,4
+174,Paper handout,4,4,3
+174,Paper handout,4,5,4
+174,Paper handout,4,7,1
+175,Paper handout,4,0,0
+175,Paper handout,4,1,3
+175,Paper handout,4,3,1
+175,Paper handout,4,5,8
+175,Paper handout,4,9,1
+176,Paper handout,3,0,3
+176,Paper handout,3,1,2
+176,Paper handout,3,3,2
+176,Paper handout,3,4,2
+176,Paper handout,3,6,1
+177,App + remote support,4,0,7
+177,App + remote support,4,2,6
+177,App + remote support,4,3,4
+177,App + remote support,4,4,6
+177,App + remote support,4,5,3
+177,App + remote support,4,6,3
+177,App + remote support,4,9,2
+177,App + remote support,4,11,3
+178,App + remote support,4,0,4
+178,App + remote support,4,1,1
+178,App + remote support,4,2,4
+178,App + remote support,4,3,3
+178,App + remote support,4,4,2
+178,App + remote support,4,5,4
+178,App + remote support,4,7,2
+178,App + remote support,4,9,2
+179,App + remote support,7,0,5
+179,App + remote support,7,1,2
+179,App + remote support,7,2,2
+179,App + remote support,7,3,3
+179,App + remote support,7,4,3
+179,App + remote support,7,5,2
+179,App + remote support,7,7,4
+179,App + remote support,7,8,1
+180,Paper handout,2,0,3
+180,Paper handout,2,1,0
+180,Paper handout,2,2,4
+180,Paper handout,2,4,3
+180,Paper handout,2,5,1
+180,Paper handout,2,9,1
+180,Paper handout,2,10,1
+181,Paper handout,7,0,3
+181,Paper handout,7,1,3
+181,Paper handout,7,2,1
+181,Paper handout,7,3,4
+181,Paper handout,7,4,5
+181,Paper handout,7,6,5
+181,Paper handout,7,9,3
+182,App + remote support,1,1,4
+182,App + remote support,1,2,4
+182,App + remote support,1,3,6
+182,App + remote support,1,4,8
+182,App + remote support,1,8,4
+182,App + remote support,1,11,4
+183,Paper handout,1,0,6
+183,Paper handout,1,2,2
+183,Paper handout,1,9,3
+184,Paper handout,2,0,3
+184,Paper handout,2,4,0
+184,Paper handout,2,6,2
+184,Paper handout,2,8,1
+185,Paper handout,7,0,1
+185,Paper handout,7,1,1
+185,Paper handout,7,3,0
+185,Paper handout,7,5,3
+186,App + remote support,1,0,3
+186,App + remote support,1,1,2
+186,App + remote support,1,2,2
+186,App + remote support,1,3,4
+186,App + remote support,1,4,5
+186,App + remote support,1,5,6
+186,App + remote support,1,6,2
+186,App + remote support,1,8,3
+187,App + remote support,6,0,1
+187,App + remote support,6,1,5
+187,App + remote support,6,3,2
+187,App + remote support,6,4,3
+187,App + remote support,6,5,5
+187,App + remote support,6,6,2
+187,App + remote support,6,7,3
+187,App + remote support,6,9,3
+188,Paper handout,4,0,1
+188,Paper handout,4,2,4
+188,Paper handout,4,4,2
+188,Paper handout,4,5,1
+188,Paper handout,4,6,2
+189,App + remote support,5,0,7
+189,App + remote support,5,1,1
+189,App + remote support,5,2,3
+189,App + remote support,5,3,1
+189,App + remote support,5,4,0
+189,App + remote support,5,5,3
+189,App + remote support,5,6,4
+189,App + remote support,5,9,3
+189,App + remote support,5,11,4
+190,App + remote support,0,0,1
+190,App + remote support,0,1,3
+190,App + remote support,0,3,4
+190,App + remote support,0,4,3
+190,App + remote support,0,5,3
+190,App + remote support,0,7,3
+190,App + remote support,0,9,5
+190,App + remote support,0,10,4
+190,App + remote support,0,11,6
+191,App + remote support,5,0,1
+191,App + remote support,5,1,3
+191,App + remote support,5,2,6
+191,App + remote support,5,3,7
+191,App + remote support,5,5,2
+191,App + remote support,5,6,5
+191,App + remote support,5,8,5
+191,App + remote support,5,10,6
+191,App + remote support,5,11,12
+192,App + remote support,0,0,2
+192,App + remote support,0,1,1
+192,App + remote support,0,2,1
+192,App + remote support,0,3,1
+192,App + remote support,0,4,5
+192,App + remote support,0,5,3
+192,App + remote support,0,7,4
+192,App + remote support,0,9,4
+192,App + remote support,0,11,1
+193,App + remote support,4,0,3
+193,App + remote support,4,1,4
+193,App + remote support,4,2,5
+193,App + remote support,4,3,5
+193,App + remote support,4,4,4
+193,App + remote support,4,6,5
+193,App + remote support,4,7,4
+194,App + remote support,6,0,2
+194,App + remote support,6,1,0
+194,App + remote support,6,3,5
+194,App + remote support,6,5,3
+194,App + remote support,6,6,5
+194,App + remote support,6,7,1
+194,App + remote support,6,8,3
+194,App + remote support,6,9,2
+194,App + remote support,6,11,2
+195,App + remote support,7,0,2
+195,App + remote support,7,1,2
+195,App + remote support,7,2,4
+195,App + remote support,7,4,4
+195,App + remote support,7,6,3
+195,App + remote support,7,7,0
+195,App + remote support,7,9,4
+195,App + remote support,7,11,6
+196,Paper handout,7,0,2
+196,Paper handout,7,1,2
+196,Paper handout,7,3,1
+196,Paper handout,7,7,1
+196,Paper handout,7,8,0
+196,Paper handout,7,10,4
+197,App + remote support,1,0,1
+197,App + remote support,1,1,4
+197,App + remote support,1,3,3
+197,App + remote support,1,4,4
+197,App + remote support,1,5,6
+197,App + remote support,1,6,3
+197,App + remote support,1,7,5
+197,App + remote support,1,9,7
+197,App + remote support,1,10,2
+197,App + remote support,1,11,2
+198,App + remote support,6,0,1
+198,App + remote support,6,3,5
+198,App + remote support,6,5,5
+198,App + remote support,6,6,3
+198,App + remote support,6,8,1
+199,App + remote support,4,0,6
+199,App + remote support,4,1,3
+199,App + remote support,4,3,2
+199,App + remote support,4,4,5
+199,App + remote support,4,5,6
+199,App + remote support,4,6,3
+199,App + remote support,4,7,6
+199,App + remote support,4,9,2
+199,App + remote support,4,10,2
+199,App + remote support,4,11,3
+200,Paper handout,5,0,2
+200,Paper handout,5,1,3
+200,Paper handout,5,2,3
+200,Paper handout,5,4,2
+200,Paper handout,5,5,1
+200,Paper handout,5,10,2
+200,Paper handout,5,11,2
+201,Paper handout,6,0,3
+201,Paper handout,6,1,1
+201,Paper handout,6,2,2
+201,Paper handout,6,3,3
+201,Paper handout,6,7,4
+202,App + remote support,3,0,3
+202,App + remote support,3,3,4
+202,App + remote support,3,5,4
+202,App + remote support,3,6,3
+202,App + remote support,3,8,3
+202,App + remote support,3,10,4
+203,App + remote support,1,0,5
+203,App + remote support,1,2,3
+203,App + remote support,1,4,6
+203,App + remote support,1,5,0
+203,App + remote support,1,6,1
+203,App + remote support,1,7,4
+203,App + remote support,1,9,4
+204,App + remote support,6,0,6
+204,App + remote support,6,1,2
+204,App + remote support,6,3,4
+204,App + remote support,6,4,2
+204,App + remote support,6,5,1
+204,App + remote support,6,6,2
+204,App + remote support,6,7,6
+204,App + remote support,6,8,2
+204,App + remote support,6,9,1
+205,App + remote support,4,1,3
+205,App + remote support,4,2,4
+205,App + remote support,4,6,8
+205,App + remote support,4,7,2
+205,App + remote support,4,9,7
+205,App + remote support,4,10,1
+206,App + remote support,1,0,5
+206,App + remote support,1,5,2
+206,App + remote support,1,6,7
+206,App + remote support,1,10,3
+207,Paper handout,3,1,5
+207,Paper handout,3,3,3
+207,Paper handout,3,4,3
+207,Paper handout,3,5,1
+207,Paper handout,3,7,3
+207,Paper handout,3,10,2
+208,App + remote support,1,0,6
+208,App + remote support,1,1,2
+208,App + remote support,1,5,2
+208,App + remote support,1,6,4
+208,App + remote support,1,7,0
+208,App + remote support,1,8,0
+208,App + remote support,1,10,4
+209,Paper handout,6,0,2
+209,Paper handout,6,1,4
+209,Paper handout,6,5,2
+209,Paper handout,6,6,7
+209,Paper handout,6,9,2
+210,Paper handout,2,1,3
+210,Paper handout,2,2,1
+210,Paper handout,2,3,4
+210,Paper handout,2,5,8
+210,Paper handout,2,7,1
+210,Paper handout,2,9,1
+211,Paper handout,0,2,7
+211,Paper handout,0,4,1
+211,Paper handout,0,6,0
+212,App + remote support,2,0,2
+212,App + remote support,2,1,5
+212,App + remote support,2,2,1
+212,App + remote support,2,5,7
+212,App + remote support,2,11,5
+213,App + remote support,4,0,7
+213,App + remote support,4,1,2
+213,App + remote support,4,2,4
+213,App + remote support,4,3,3
+213,App + remote support,4,6,2
+213,App + remote support,4,8,3
+213,App + remote support,4,11,2
+214,App + remote support,4,1,4
+214,App + remote support,4,2,3
+214,App + remote support,4,3,4
+214,App + remote support,4,4,3
+214,App + remote support,4,5,5
+214,App + remote support,4,6,3
+214,App + remote support,4,7,2
+214,App + remote support,4,8,4
+214,App + remote support,4,9,1
+214,App + remote support,4,10,5
+215,Paper handout,6,0,1
+215,Paper handout,6,4,2
+215,Paper handout,6,5,4
+215,Paper handout,6,9,5
+216,App + remote support,2,0,2
+216,App + remote support,2,1,3
+216,App + remote support,2,3,4
+216,App + remote support,2,4,6
+216,App + remote support,2,5,5
+216,App + remote support,2,6,3
+216,App + remote support,2,8,2
+216,App + remote support,2,11,2
+217,Paper handout,5,0,1
+217,Paper handout,5,1,1
+217,Paper handout,5,2,3
+217,Paper handout,5,3,3
+217,Paper handout,5,5,4
+217,Paper handout,5,8,2
+218,App + remote support,7,0,3
+218,App + remote support,7,1,5
+218,App + remote support,7,2,4
+218,App + remote support,7,3,3
+218,App + remote support,7,4,1
+218,App + remote support,7,5,2
+218,App + remote support,7,7,4
+218,App + remote support,7,9,3
+218,App + remote support,7,10,1
+219,Paper handout,2,0,1
+219,Paper handout,2,1,4
+219,Paper handout,2,2,2
+219,Paper handout,2,3,0
+219,Paper handout,2,4,3
+220,App + remote support,0,0,4
+220,App + remote support,0,1,1
+220,App + remote support,0,2,4
+220,App + remote support,0,4,4
+220,App + remote support,0,5,9
+220,App + remote support,0,7,6
+220,App + remote support,0,8,3
+220,App + remote support,0,9,3
+220,App + remote support,0,10,5
+220,App + remote support,0,11,2
+221,Paper handout,5,0,4
+221,Paper handout,5,5,7
+221,Paper handout,5,6,2
+221,Paper handout,5,10,5
+222,Paper handout,4,0,4
+222,Paper handout,4,1,2
+222,Paper handout,4,2,2
+222,Paper handout,4,3,1
+222,Paper handout,4,5,2
+223,Paper handout,2,0,3
+223,Paper handout,2,1,2
+223,Paper handout,2,2,5
+223,Paper handout,2,4,4
+223,Paper handout,2,10,4
+224,App + remote support,4,0,4
+224,App + remote support,4,1,2
+224,App + remote support,4,5,5
+224,App + remote support,4,8,5
+224,App + remote support,4,10,7
+224,App + remote support,4,11,5
+225,App + remote support,5,0,3
+225,App + remote support,5,1,4
+225,App + remote support,5,2,2
+225,App + remote support,5,3,5
+225,App + remote support,5,9,2
+225,App + remote support,5,11,2
+226,App + remote support,6,0,5
+226,App + remote support,6,1,5
+226,App + remote support,6,5,7
+226,App + remote support,6,7,9
+226,App + remote support,6,8,3
+226,App + remote support,6,9,2
+226,App + remote support,6,10,3
+227,Paper handout,1,0,4
+227,Paper handout,1,1,2
+227,Paper handout,1,4,6
+227,Paper handout,1,6,2
+228,App + remote support,3,0,2
+228,App + remote support,3,1,2
+228,App + remote support,3,2,5
+228,App + remote support,3,7,2
+228,App + remote support,3,10,3
+228,App + remote support,3,11,5
+229,Paper handout,2,0,3
+229,Paper handout,2,1,5
+229,Paper handout,2,2,4
+229,Paper handout,2,3,4
+229,Paper handout,2,4,0
+229,Paper handout,2,11,4
+230,Paper handout,2,5,3
+230,Paper handout,2,8,2
+231,App + remote support,0,0,1
+231,App + remote support,0,2,2
+231,App + remote support,0,4,5
+231,App + remote support,0,5,5
+231,App + remote support,0,6,2
+231,App + remote support,0,7,4
+231,App + remote support,0,9,2
+231,App + remote support,0,11,4
+232,Paper handout,3,0,3
+232,Paper handout,3,3,3
+232,Paper handout,3,7,1
+232,Paper handout,3,8,2
+232,Paper handout,3,9,4
+232,Paper handout,3,10,3
+233,Paper handout,0,0,3
+233,Paper handout,0,1,4
+233,Paper handout,0,2,2
+233,Paper handout,0,9,2
+234,App + remote support,7,0,8
+234,App + remote support,7,1,7
+234,App + remote support,7,2,2
+234,App + remote support,7,3,6
+234,App + remote support,7,4,6
+234,App + remote support,7,5,8
+234,App + remote support,7,6,2
+234,App + remote support,7,7,4
+234,App + remote support,7,9,3
+234,App + remote support,7,10,2
+234,App + remote support,7,11,3
+235,App + remote support,4,0,2
+235,App + remote support,4,1,2
+235,App + remote support,4,2,4
+235,App + remote support,4,4,4
+235,App + remote support,4,7,1
+235,App + remote support,4,8,4
+236,Paper handout,3,0,3
+236,Paper handout,3,1,2
+236,Paper handout,3,2,2
+236,Paper handout,3,3,3
+236,Paper handout,3,4,4
+236,Paper handout,3,6,2
+236,Paper handout,3,10,3
+237,Paper handout,1,1,1
+237,Paper handout,1,4,3
+237,Paper handout,1,5,4
+237,Paper handout,1,7,1
+238,App + remote support,7,0,7
+238,App + remote support,7,1,3
+238,App + remote support,7,3,4
+238,App + remote support,7,4,3
+238,App + remote support,7,5,3
+238,App + remote support,7,6,3
+238,App + remote support,7,8,2
+238,App + remote support,7,11,6
+239,Paper handout,4,1,4
+239,Paper handout,4,7,2
+240,App + remote support,7,0,2
+240,App + remote support,7,2,5
+240,App + remote support,7,3,4
+240,App + remote support,7,4,4
+240,App + remote support,7,5,3
+240,App + remote support,7,7,7
+240,App + remote support,7,10,6
+241,App + remote support,5,0,8
+241,App + remote support,5,1,6
+241,App + remote support,5,4,5
+241,App + remote support,5,5,3
+241,App + remote support,5,6,7
+241,App + remote support,5,7,2
+241,App + remote support,5,9,2
+241,App + remote support,5,10,3
+242,App + remote support,7,0,1
+242,App + remote support,7,1,3
+242,App + remote support,7,2,4
+242,App + remote support,7,3,4
+242,App + remote support,7,5,2
+242,App + remote support,7,6,4
+242,App + remote support,7,7,4
+242,App + remote support,7,11,3
+243,Paper handout,7,0,2
+243,Paper handout,7,2,2
+243,Paper handout,7,6,4
+243,Paper handout,7,9,0
+243,Paper handout,7,11,1
+244,Paper handout,5,0,3
+244,Paper handout,5,3,9
+244,Paper handout,5,6,8
+244,Paper handout,5,7,4
+244,Paper handout,5,9,1
+245,Paper handout,2,1,1
+245,Paper handout,2,2,2
+245,Paper handout,2,3,3
+245,Paper handout,2,4,3
+245,Paper handout,2,5,3
+245,Paper handout,2,6,3
+245,Paper handout,2,7,4
+245,Paper handout,2,8,0
+245,Paper handout,2,11,2
+246,Paper handout,6,0,1
+246,Paper handout,6,1,3
+246,Paper handout,6,2,4
+246,Paper handout,6,4,1
+246,Paper handout,6,5,4
+247,Paper handout,2,1,2
+247,Paper handout,2,6,2
+247,Paper handout,2,8,1
+247,Paper handout,2,9,1
+248,App + remote support,6,0,5
+248,App + remote support,6,1,5
+248,App + remote support,6,2,3
+248,App + remote support,6,3,3
+248,App + remote support,6,4,5
+248,App + remote support,6,5,3
+248,App + remote support,6,7,4
+248,App + remote support,6,8,3
+249,App + remote support,2,0,4
+249,App + remote support,2,1,1
+249,App + remote support,2,2,3
+249,App + remote support,2,4,7
+249,App + remote support,2,6,7
+250,Paper handout,0,2,2
+250,Paper handout,0,3,4
+250,Paper handout,0,4,2
+250,Paper handout,0,7,2
+250,Paper handout,0,10,2
+251,Paper handout,0,2,1
+251,Paper handout,0,7,2
+252,App + remote support,3,0,1
+252,App + remote support,3,2,5
+252,App + remote support,3,3,3
+252,App + remote support,3,4,1
+252,App + remote support,3,5,1
+252,App + remote support,3,6,1
+252,App + remote support,3,7,5
+252,App + remote support,3,9,2
+253,App + remote support,5,0,1
+253,App + remote support,5,1,3
+253,App + remote support,5,3,2
+253,App + remote support,5,4,3
+253,App + remote support,5,6,6
+253,App + remote support,5,8,4
+253,App + remote support,5,9,6
+253,App + remote support,5,11,5
+254,Paper handout,2,8,1
+254,Paper handout,2,10,3
+254,Paper handout,2,11,2
+255,App + remote support,6,0,3
+255,App + remote support,6,1,5
+255,App + remote support,6,2,3
+255,App + remote support,6,3,6
+255,App + remote support,6,4,4
+255,App + remote support,6,6,3
+255,App + remote support,6,7,4
+255,App + remote support,6,10,2
+256,Paper handout,2,0,3
+256,Paper handout,2,2,3
+256,Paper handout,2,4,1
+256,Paper handout,2,6,2
+257,App + remote support,3,0,5
+257,App + remote support,3,1,4
+257,App + remote support,3,3,4
+257,App + remote support,3,4,2
+257,App + remote support,3,5,3
+257,App + remote support,3,6,3
+257,App + remote support,3,7,2
+257,App + remote support,3,8,1
+257,App + remote support,3,10,3
+257,App + remote support,3,11,3
+258,Paper handout,2,0,2
+258,Paper handout,2,1,0
+258,Paper handout,2,2,1
+258,Paper handout,2,6,2
+258,Paper handout,2,8,1
+258,Paper handout,2,10,1
+259,App + remote support,4,0,3
+259,App + remote support,4,1,3
+259,App + remote support,4,3,1
+259,App + remote support,4,4,4
+259,App + remote support,4,5,4
+259,App + remote support,4,7,1
+259,App + remote support,4,8,3
+259,App + remote support,4,9,2
+259,App + remote support,4,11,5
+260,App + remote support,1,0,7
+260,App + remote support,1,1,2
+260,App + remote support,1,2,3
+260,App + remote support,1,3,1
+260,App + remote support,1,5,6
+260,App + remote support,1,6,2
+260,App + remote support,1,8,3
+261,Paper handout,7,6,3
+261,Paper handout,7,8,3
+262,Paper handout,7,2,0
+262,Paper handout,7,4,1
+262,Paper handout,7,5,1
+263,App + remote support,5,0,4
+263,App + remote support,5,1,3
+263,App + remote support,5,2,4
+263,App + remote support,5,3,10
+263,App + remote support,5,4,6
+263,App + remote support,5,5,3
+263,App + remote support,5,6,8
+263,App + remote support,5,7,4
+263,App + remote support,5,8,4
+263,App + remote support,5,10,6
+263,App + remote support,5,11,4
+264,App + remote support,4,0,2
+264,App + remote support,4,1,4
+264,App + remote support,4,4,2
+264,App + remote support,4,6,6
+264,App + remote support,4,8,4
+264,App + remote support,4,9,7
+264,App + remote support,4,10,2
+264,App + remote support,4,11,1
+265,App + remote support,5,3,5
+265,App + remote support,5,4,0
+265,App + remote support,5,6,7
+265,App + remote support,5,7,1
+265,App + remote support,5,9,3
+265,App + remote support,5,10,6
+265,App + remote support,5,11,1
+266,Paper handout,3,0,5
+266,Paper handout,3,1,1
+266,Paper handout,3,4,3
+266,Paper handout,3,9,1
+267,Paper handout,7,1,2
+267,Paper handout,7,2,1
+267,Paper handout,7,6,4
+267,Paper handout,7,8,6
+268,App + remote support,0,0,3
+268,App + remote support,0,1,4
+268,App + remote support,0,3,1
+268,App + remote support,0,4,2
+268,App + remote support,0,5,4
+268,App + remote support,0,6,0
+268,App + remote support,0,8,2
+268,App + remote support,0,9,5
+268,App + remote support,0,11,2
+269,Paper handout,1,0,2
+269,Paper handout,1,1,2
+269,Paper handout,1,4,1
+269,Paper handout,1,5,4
+270,Paper handout,3,0,3
+270,Paper handout,3,1,2
+270,Paper handout,3,4,1
+270,Paper handout,3,6,5
+270,Paper handout,3,10,2
+271,Paper handout,5,0,1
+271,Paper handout,5,1,1
+271,Paper handout,5,2,5
+271,Paper handout,5,4,4
+271,Paper handout,5,6,2
+271,Paper handout,5,7,0
+271,Paper handout,5,9,4
+271,Paper handout,5,10,2
+272,Paper handout,5,0,3
+272,Paper handout,5,2,1
+272,Paper handout,5,9,1
+273,Paper handout,5,0,1
+273,Paper handout,5,1,2
+273,Paper handout,5,2,2
+273,Paper handout,5,3,3
+273,Paper handout,5,7,3
+274,App + remote support,7,0,0
+274,App + remote support,7,1,5
+274,App + remote support,7,3,4
+274,App + remote support,7,4,3
+274,App + remote support,7,5,3
+274,App + remote support,7,7,9
+274,App + remote support,7,9,3
+274,App + remote support,7,10,5
+275,Paper handout,6,0,0
+275,Paper handout,6,1,3
+275,Paper handout,6,3,1
+275,Paper handout,6,4,3
+275,Paper handout,6,7,1
+275,Paper handout,6,8,0
+275,Paper handout,6,10,6
+276,App + remote support,7,0,4
+276,App + remote support,7,2,3
+276,App + remote support,7,4,5
+276,App + remote support,7,5,2
+276,App + remote support,7,6,1
+276,App + remote support,7,7,1
+276,App + remote support,7,8,2
+276,App + remote support,7,9,7
+276,App + remote support,7,11,5
+277,Paper handout,2,1,1
+277,Paper handout,2,3,1
+277,Paper handout,2,5,7
+277,Paper handout,2,11,2
+278,Paper handout,5,4,3
+278,Paper handout,5,8,3
+279,Paper handout,5,0,1
+279,Paper handout,5,1,3
+279,Paper handout,5,3,2
+279,Paper handout,5,5,2
+280,App + remote support,4,0,3
+280,App + remote support,4,1,2
+280,App + remote support,4,2,1
+280,App + remote support,4,3,4
+280,App + remote support,4,4,6
+280,App + remote support,4,5,3
+280,App + remote support,4,6,1
+280,App + remote support,4,7,4
+280,App + remote support,4,9,5
+280,App + remote support,4,11,5
+281,App + remote support,4,0,3
+281,App + remote support,4,2,1
+281,App + remote support,4,3,2
+281,App + remote support,4,4,5
+281,App + remote support,4,5,5
+281,App + remote support,4,6,3
+281,App + remote support,4,7,3
+281,App + remote support,4,10,2
+282,App + remote support,4,0,4
+282,App + remote support,4,1,3
+282,App + remote support,4,2,0
+282,App + remote support,4,3,3
+282,App + remote support,4,4,3
+282,App + remote support,4,5,4
+282,App + remote support,4,6,2
+282,App + remote support,4,7,1
+282,App + remote support,4,11,5
+283,App + remote support,3,0,7
+283,App + remote support,3,1,4
+283,App + remote support,3,2,3
+283,App + remote support,3,3,6
+283,App + remote support,3,5,3
+283,App + remote support,3,7,1
+283,App + remote support,3,9,3
+283,App + remote support,3,10,2
+283,App + remote support,3,11,3
+284,App + remote support,1,0,5
+284,App + remote support,1,1,2
+284,App + remote support,1,2,8
+284,App + remote support,1,5,5
+284,App + remote support,1,6,5
+284,App + remote support,1,7,0
+284,App + remote support,1,9,9
+284,App + remote support,1,11,2
+285,Paper handout,0,0,0
+285,Paper handout,0,3,3
+285,Paper handout,0,5,1
+285,Paper handout,0,9,2
+286,App + remote support,0,0,4
+286,App + remote support,0,1,5
+286,App + remote support,0,4,2
+286,App + remote support,0,5,2
+286,App + remote support,0,6,2
+286,App + remote support,0,8,5
+286,App + remote support,0,9,6
+286,App + remote support,0,10,3
+286,App + remote support,0,11,6
+287,App + remote support,2,0,4
+287,App + remote support,2,1,1
+287,App + remote support,2,3,3
+287,App + remote support,2,5,2
+287,App + remote support,2,8,5
+287,App + remote support,2,9,2
+287,App + remote support,2,11,1
+288,App + remote support,2,2,2
+288,App + remote support,2,4,0
+288,App + remote support,2,5,6
+288,App + remote support,2,7,3
+288,App + remote support,2,9,7
+288,App + remote support,2,10,6
+289,Paper handout,7,0,4
+289,Paper handout,7,1,4
+289,Paper handout,7,3,3
+289,Paper handout,7,5,1
+289,Paper handout,7,7,2
+289,Paper handout,7,8,5
+290,Paper handout,1,0,2
+290,Paper handout,1,1,5
+290,Paper handout,1,2,2
+290,Paper handout,1,4,5
+290,Paper handout,1,5,2
+290,Paper handout,1,9,3
+291,App + remote support,1,0,4
+291,App + remote support,1,1,2
+291,App + remote support,1,2,3
+291,App + remote support,1,3,0
+291,App + remote support,1,4,5
+291,App + remote support,1,6,1
+291,App + remote support,1,8,4
+291,App + remote support,1,10,3
+291,App + remote support,1,11,5
+292,App + remote support,0,0,3
+292,App + remote support,0,3,5
+292,App + remote support,0,4,6
+292,App + remote support,0,5,3
+292,App + remote support,0,6,5
+292,App + remote support,0,7,3
+292,App + remote support,0,8,1
+292,App + remote support,0,10,3
+292,App + remote support,0,11,2
+293,App + remote support,0,1,3
+293,App + remote support,0,2,0
+293,App + remote support,0,4,5
+293,App + remote support,0,5,2
+293,App + remote support,0,6,3
+293,App + remote support,0,7,3
+293,App + remote support,0,9,6
+294,App + remote support,5,1,3
+294,App + remote support,5,2,3
+294,App + remote support,5,3,3
+294,App + remote support,5,5,7
+294,App + remote support,5,7,3
+294,App + remote support,5,9,6
+294,App + remote support,5,11,5
+295,App + remote support,2,0,6
+295,App + remote support,2,2,3
+295,App + remote support,2,3,1
+295,App + remote support,2,4,4
+295,App + remote support,2,5,7
+295,App + remote support,2,6,5
+295,App + remote support,2,7,3
+296,App + remote support,4,0,5
+296,App + remote support,4,2,4
+296,App + remote support,4,3,4
+296,App + remote support,4,5,7
+296,App + remote support,4,6,6
+296,App + remote support,4,9,3
+296,App + remote support,4,11,3
+297,Paper handout,0,1,3
+297,Paper handout,0,8,0
+297,Paper handout,0,9,3
+298,Paper handout,6,0,4
+298,Paper handout,6,2,5
+298,Paper handout,6,5,2
+298,Paper handout,6,6,5
+299,Paper handout,2,1,3
+299,Paper handout,2,3,2
+299,Paper handout,2,4,2
+299,Paper handout,2,5,3
+299,Paper handout,2,9,2
