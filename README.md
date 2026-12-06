@@ -1,6 +1,6 @@
-# Digital Healthcare and Physical Therapy — Companion Notebooks
+# Digital Healthcare and Physical Therapy: Companion Notebooks
 
-Practice notebooks for the textbook **_Digital Healthcare and Physical Therapy: Sensors, Telerehabilitation and AI for Movement_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** — [ksair.org](https://ksair.org).
+Practice notebooks for the textbook **_Digital Healthcare and Physical Therapy: Sensors, Telerehabilitation and AI for Movement_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** ([ksair.org](https://ksair.org)).
 
 Each chapter of the book has one Google Colab notebook that reproduces the chapter's tables and figures and lets you change the conditions yourself. No installation is needed: click **Open in Colab** next to a chapter.
 
